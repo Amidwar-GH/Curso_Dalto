@@ -1,0 +1,33 @@
+
+/* "$" todos se seleccionan todos los elementos que tengan .extension
+"^" se selecciona todos los elementos con: mnombre.extension cualquiera*/
+img [src="yK.jfif"]{
+    width: 100%;
+}
+
+/* Con esto seleccionamo absolutamente todos los li pero si quisiera seleccionar solo los li que estan dentro de un ul hacemos otra cosa
+li{
+    color: rebeccapurple;
+}
+*/
+
+ul li{
+    color: blueviolet;
+}
+
+ul strong{
+    color: brown;
+}
+
+/*Para seleccionar un hijo directo se pone ">" */
+/*tambien se puede concatenas por ejempplo ul > li > a */
+ul > strong{
+    color: aquamarine;
+}
+
+
+/*Selector adyacente*/
+/*Osea seleccionamos al hermano basicamente o a la etiqueta que esta por debajo por ejmplo despues del h1 esta el p y se selecciona el p con el signo +*/
+h1 + p{
+    color:crimson;
+}

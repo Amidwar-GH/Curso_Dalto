@@ -1,0 +1,49 @@
+.header-cafetería{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5%;
+    background-color: #2b1e16;
+}
+
+.nav-links{
+    display: flex;
+    gap: 2rem;
+}
+
+.logo{
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #f5ebe0;
+    text-decoration: none;
+}
+
+.logo span{
+    color: #d4a373;
+}
+
+.nav-links a{
+    color: #e6ccb2;
+    text-decoration: none;
+    font-weight: 500;
+    transition:color .3s ease;
+}
+
+.nav-links a:hover{
+    color: #d4a373;
+}
+
+.btn-pedir{
+    background-color: #d4a373;
+    color: #2b1e16;
+    padding: 0.6rem 1.4rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform .2s ease, background-color .3s ease;
+}
+
+.btn-pedir:hover{
+    background-color: #faedcd;
+    transform: translate(-2px)
+}

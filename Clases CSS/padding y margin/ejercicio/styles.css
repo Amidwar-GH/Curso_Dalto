@@ -1,0 +1,53 @@
+body{
+    background-color: #ffffff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.card{
+    background:#9146FF;
+    text-align: center;
+    width: 300px;
+    margin:auto;
+    margin-top:50px;
+    padding: 20px 10px;
+    box-sizing:border-box;
+    box-shadow: 0px 0px 18px #000a;
+    border-radius:8px;
+    background:linear-gradient(#9146FF, #300f8b);
+}
+
+.card_title{
+    padding-top: 10px;
+    font-size: 22px;
+    margin:0;
+    color: #f0f0ff;
+}
+
+.card_subtitle{
+    font-size: 13px;
+    font-weight: 100;
+    letter-spacing: 2px;
+    margin:0;
+    margin-top: 5px;
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.card_content{
+    font-size: 8px;
+    padding:10px;
+    margin:0;
+    padding-bottom: 0;
+    text-align:justify;
+    margin:0;
+    color:#d6bdff;
+}
+
+.card_img{
+    width: 100px;
+    border-radius:50%;
+    box-shadow:0px 0px 8px #000a;
+}
+
+

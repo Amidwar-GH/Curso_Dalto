@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    background-color: #0f172a;
+    color:#f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.profile-card{
+    background-color: #1e293b;
+    width: 100%;
+    max-width: 450px;
+    padding:32px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+}

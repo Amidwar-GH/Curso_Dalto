@@ -1,0 +1,31 @@
+/* 1. EL ESCENARIO */
+.escena-3d {
+  position: relative;
+  width: 500px;
+  height: 400px;
+  margin: 50px auto;
+  perspective: 1000px; /* Permite efectos 3D en los elementos hijos */
+}
+
+/* 2. REGLA GENERAL */
+.capa {
+  position: absolute;
+}
+
+/* 3. IMAGEN BASE (Totalmente congelada / fija) */
+.capa-base {
+  width: 100%;
+  height: auto;
+  top: 0;
+  left: 0;
+  /* No lleva ningún transform, se queda fija siempre */
+}
+
+/* 4. IMAGEN FLOTANTE (La que reaccionará al ratón) */
+.capa-flotante {
+  width: 200px;
+  top: 40px;
+  right: 20px;
+  /* Transición suave para que no dé tirones */
+  transition: transform 0.1s ease-out; 
+}

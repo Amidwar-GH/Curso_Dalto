@@ -1,0 +1,16 @@
+.formulario{
+    background-color: red;
+    padding: 30px;
+}
+
+.formulario_input{
+    padding: 10px;
+    width: 90%;
+    margin: 5px;
+}
+
+.formulario_submit{
+    background-color: black;
+    color: white;
+    width: 50%;
+}
